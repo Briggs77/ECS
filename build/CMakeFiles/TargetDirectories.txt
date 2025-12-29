@@ -1,0 +1,4 @@
+C:/Projects/ECS/build/CMakeFiles/ecs.dir
+C:/Projects/ECS/build/CMakeFiles/main.dir
+C:/Projects/ECS/build/CMakeFiles/ALL_BUILD.dir
+C:/Projects/ECS/build/CMakeFiles/ZERO_CHECK.dir

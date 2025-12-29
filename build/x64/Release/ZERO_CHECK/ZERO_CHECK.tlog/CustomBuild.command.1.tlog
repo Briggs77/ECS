@@ -1,0 +1,10 @@
+^C:\PROJECTS\ECS\BUILD\CMAKEFILES\8D6D26D3CF09E3CC8C80F41354D73BF8\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Projects/ECS -BC:/Projects/ECS/build --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Projects/ECS/build/ecs.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
